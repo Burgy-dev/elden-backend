@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  marker_id: MyString
+  marker_type: MyString
+
+two:
+  user: two
+  marker_id: MyString
+  marker_type: MyString
