@@ -1,6 +1,6 @@
 Rails.application.config.middleware.insert_before 0, Rack::Cors do
   allow do
-    origins "https://burgy-dev.github.io"
+    origins "http://localhost:5173", "https://burgy-dev.github.io"
 
     resource '*',
       headers: :any,
